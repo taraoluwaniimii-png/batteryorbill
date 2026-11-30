@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://batteryorbill.dpdns.org/sitemap.xml
