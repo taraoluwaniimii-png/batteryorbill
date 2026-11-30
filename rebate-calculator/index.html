@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Battery Rebate Calculator: Cheaper Home Batteries Program Discount by Size</title>
+<meta name="description" content="Estimate your federal home battery rebate by battery size, and see what the 1 January 2027 step down does to it. Uses the official STC factors and size tiers.">
+<link rel="canonical" href="https://batteryorbill.dpdns.org/rebate-calculator/">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <div class="brand"><a class="name" href="/">Battery <span>or</span> Bill</a><span class="tag">Australia's home battery rebate, explained plainly</span></div>
+  <nav class="main">
+    <a href="/">Home</a>
+    <a href="/rebate-calculator/">Rebate Calculator</a>
+    <a href="/home-battery-rebate-changes-1-january-2027/">Latest: The 1 January Cut</a>
+    <a href="/about/">About</a>
+  </nav>
+</div></header>
+<main><div class="wrap">
+
+<h1>Home Battery Rebate Calculator</h1>
+<p class="lede">Slide to your battery's usable size. The calculator applies the federal Cheaper Home Batteries Program rules: the STC factor for the installation period, and the size tiers that taper the rate above 14 kWh.</p>
+
+<section class="calc" aria-label="Rebate calculator">
+  <label for="kwh">Battery size: <span id="kwhVal">10 kWh</span> usable</label>
+  <input type="range" id="kwh" min="5" max="50" step="0.5" value="10">
+  <div class="outs">
+    <div class="out"><b id="outNow">$—</b><span>Estimated discount if installed by 31 December 2026 (factor 6.8)</span></div>
+    <div class="out"><b id="outLater">$—</b><span>If installed from 1 January 2027 (factor 5.7)</span></div>
+    <div class="out diff"><b id="outDiff">$—</b><span>What waiting past New Year costs you</span></div>
+  </div>
+  <p class="small">Illustrative only. Uses a certificate value of AUD $37 (recent market range $37 to $39, clearing house price $40). Some installers deduct a handling fee. Your installer's itemised quote, showing the certificate count and price per certificate, is the figure that counts.</p>
+</section>
+
+<h2>How the estimate is worked out</h2>
+<p>The discount equals your battery's effective capacity, multiplied by the STC factor in force on your installation date, multiplied by the certificate price. Effective capacity is not the same as nameplate size, because the rate tapers:</p>
+<table>
+<tr><th>Usable capacity</th><th>Share of the factor it earns</th></tr>
+<tr><td>First 14 kWh</td><td>100 percent</td></tr>
+<tr><td>14 to 28 kWh</td><td>60 percent</td></tr>
+<tr><td>28 to 50 kWh</td><td>15 percent</td></tr>
+<tr><td>Above 50 kWh</td><td>Nothing</td></tr>
+</table>
+<p>That taper is why a 28 kWh battery does not attract double the discount of a 14 kWh battery. It is also why the average installed size fell after the tiers arrived in May 2026.</p>
+<p>For the full step down schedule to 2030 and the installation date rule, read <a href="/home-battery-rebate-changes-1-january-2027/">what waiting will cost you</a>.</p>
+
+<div class="disclaimer">General information only. This calculator gives an estimate from published program rules and a recent certificate price. It is not financial advice, and it does not replace an itemised installer quote.</div>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <p>Battery or Bill. Independent explanations of Australian home battery rebates, sizing and payback. Figures sourced from the Department of Climate Change, Energy, the Environment and Water and the Clean Energy Regulator, with the checked date shown on every page.</p>
+</div></footer>
+<script src="/calculator.js"></script>
+</body>
+</html>
